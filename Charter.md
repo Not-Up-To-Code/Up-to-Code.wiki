@@ -25,13 +25,13 @@
 * In charge of UI
 * In charge of deployment
 
-### Braxton Soto
+### Sina Khajeh Pour
 
 * In charge of development
 * In charge of UI
 * In charge of deployment
 
-### Braxton Soto
+### Thomas Evans
 
 * In charge of development
 * In charge of UI
