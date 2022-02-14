@@ -9,7 +9,7 @@
 
 ### Alex Losser
 
-* Sprint 1: Scrum Master
+* Sprint 1: No role
 * Sprint 2: No role
 * Sprint 3: No role
 * Sprint 4: No role
@@ -23,7 +23,7 @@
 
 ### Braxton Soto
 
-* Sprint 1: No role
+* Sprint 1: Scrum Master
 * Sprint 2: No role
 * Sprint 3: No role
 * Sprint 4: No role
