@@ -5,13 +5,12 @@
 
 Develop a tool that allows a user to:
 
-* Design and/or prototype a User Interface including the ability to:
-* Construct both UI Wireframe and IFML Diagrams using a vector drawing approach
-* Be capable of viewing and editing both types of diagrams
-* Associate diagrams to a specific user and be able to save these into "folders" associated with the user
-* Be extensible to later allow collaborative editing
-* Be able to export diagrams to either PNG or SVG formats
-* Each of these functions should be provided by both the Web and Desktop UIs
+* Create and manage a library of Essentialized practices
+* Play the essence serious games
+* Create both overview diagrams and cards
+* Generate cards and export them to PNG or SVG
+* Associate users to a team (for the games)
+* Generate charts based on data from games played
 
 ## Team Members and Scrum Roles
 
