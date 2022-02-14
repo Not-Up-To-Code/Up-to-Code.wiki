@@ -5,7 +5,7 @@
 
 ### Our goals
 
-## Team Members and Roles
+## Team Members and Scrum Roles
 
 ### Alex Losser
 
