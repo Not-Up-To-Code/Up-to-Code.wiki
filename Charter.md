@@ -13,7 +13,7 @@ It is our team's hope to further advance each of our skills in software developm
 
 ## Team Roles
 
-### Benjamin Keninger
+### Alex Losser
 
 * Team Leader
 * In charge of the Git
