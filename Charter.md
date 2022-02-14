@@ -5,7 +5,7 @@
 
 ### Our goals
 
-## Team Roles
+## Team Members and Roles
 
 ### Alex Losser
 
@@ -13,7 +13,7 @@
 * In charge of the Git
 * In charge of testing
 
-### Emily Elzinga
+### Benjamin Keninger
 
 * In charge of design
 * In charge of build
