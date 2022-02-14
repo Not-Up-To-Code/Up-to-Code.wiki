@@ -60,9 +60,9 @@ Proper communication (discussed in the section below) will ensure that each memb
 * If a dispute or difference in opinion arises it will be resolved by a simple majority vote ( Proper communication and simple fairness should resolve most, if not all, disputes)
 * As a final and last resort, a dispute may be resolved with the class professor, Isaac Griffith.
 
-##Technologies
-*Backend: Java
-*Front-end: HTML, Javalin, and Vue.js
-*Microservice Framework: Docker
-*User Interface Framework: JavaFX and Vue.js
-*Test Framework: TestFX and Junit
+## Technologies
+* Backend: Java
+* Front-end: HTML, Javalin, and Vue.js
+* Microservice Framework: Docker
+* User Interface Framework: JavaFX and Vue.js
+* Test Framework: TestFX and Junit
