@@ -3,13 +3,7 @@
 
 ### Objective
 
-The purpose of this project is to develop a digital form of the board game Acquire, an investment-themed game where the objective is to accrue the most wealth via building and managing hotel chains. The game will have a functioning save system, a graphical user interface(GUI), and will support multiplayer of at least two people. 
-
-This is the rulebook we will be basing our game off of: https://media.wizards.com/2015/downloads/ah/acquire_rules.pdf
-
 ### Our goals
-
-It is our team's hope to further advance each of our skills in software development. Throughout this project, we will gain experience with team management and cooperation, design, testing, deployment, and many other aspects of building software.
 
 ## Team Roles
 
@@ -35,7 +29,7 @@ Proper communication (discussed in the section below) will ensure that each memb
 
 ## Communication
 * Discord will be the primary mode of virtual communication for the team, though email may be used.
-* The team will hold meetings twice a week in the ISU College of Business study rooms (dates and times of meetings may vary)
+* The team will hold meetings twice a week in the ISU College of Business study rooms or Pond Student Union Building on Mondays after class and Thursdays at 1:00PM (dates and times of meetings may vary)
 * If in-person meetings are not possible, then virtual meetings will be held through Discord
 * Meetings will be scheduled so that all members will be able to attend
 * If after a meeting has been scheduled a member is unable to attend, it is expected that they give fair warning to the team so that the meeting may be rescheduled (or, if not possible to reschedule, restructured in terms of the purpose of the meeting)
