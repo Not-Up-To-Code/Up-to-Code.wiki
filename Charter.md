@@ -3,6 +3,8 @@
 
 ### Description
 
+This project is a digital library of Essentialized practices that will allow the user to view cards, Essence diagrams, and play Essence serious games.
+
 ### Objective
 
 Develop a tool that allows a user to:
