@@ -16,7 +16,7 @@
 
 ### Benjamin Keninger
 
-* Sprint 1: Scrum Master
+* Sprint 1: Product Owner
 * Sprint 2: No role
 * Sprint 3: No role
 * Sprint 4: No role
