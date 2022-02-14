@@ -9,33 +9,38 @@
 
 ### Alex Losser
 
-* Team Leader
-* In charge of the Git
-* In charge of testing
+* Sprint 1: Scrum Master
+* Sprint 2: No role
+* Sprint 3: No role
+* Sprint 4: No role
 
 ### Benjamin Keninger
 
-* In charge of design
-* In charge of build
-* In charge of requirements
+* Sprint 1: Scrum Master
+* Sprint 2: No role
+* Sprint 3: No role
+* Sprint 4: No role
 
 ### Braxton Soto
 
-* In charge of development
-* In charge of UI
-* In charge of deployment
+* Sprint 1: No role
+* Sprint 2: No role
+* Sprint 3: No role
+* Sprint 4: No role
 
 ### Sina Khajeh Pour
 
-* In charge of development
-* In charge of UI
-* In charge of deployment
+* Sprint 1: No role
+* Sprint 2: No role
+* Sprint 3: No role
+* Sprint 4: No role
 
 ### Thomas Evans
 
-* In charge of development
-* In charge of UI
-* In charge of deployment
+* Sprint 1: No role
+* Sprint 2: No role
+* Sprint 3: No role
+* Sprint 4: No role
 
 Proper communication (discussed in the section below) will ensure that each member is fulfilling their job requirements. Although the roles are divided among the team, this is a group project and as such, each member has a stake in ensuring that all parts of the project succeed. It is up to the team as a whole to make sure that the project is in overall good order and that each member is adhering to their responsibilities.
 
