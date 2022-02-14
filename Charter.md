@@ -19,7 +19,19 @@
 * In charge of build
 * In charge of requirements
 
-### Michael Collier
+### Braxton Soto
+
+* In charge of development
+* In charge of UI
+* In charge of deployment
+
+### Braxton Soto
+
+* In charge of development
+* In charge of UI
+* In charge of deployment
+
+### Braxton Soto
 
 * In charge of development
 * In charge of UI
