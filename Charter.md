@@ -1,6 +1,8 @@
 
 ## Project Summary
 
+### Description
+
 ### Objective
 
 Develop a tool that allows a user to:
