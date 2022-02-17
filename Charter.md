@@ -53,7 +53,7 @@ Develop a tool that allows a user to:
 * Sprint 3: No role
 * Sprint 4: No role
 
-Scrum Lite will be used to track the track the progress of the project
+Scrum Lite, implemented using Project Board tool on GitHub, will be used to track the track the progress of the project.
 
 Proper communication (discussed in the section below) will ensure that each member is fulfilling their job requirements. Although the roles are divided among the team, this is a group project and as such, each member has a stake in ensuring that all parts of the project succeed. It is up to the team as a whole to make sure that the project is in overall good order and that each member is adhering to their responsibilities.
 
