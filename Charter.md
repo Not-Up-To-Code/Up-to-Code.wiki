@@ -72,3 +72,4 @@ Proper communication (discussed in the section below) will ensure that each memb
 * Microservice Framework: Docker
 * User Interface Framework: JavaFX and Vue.js
 * Test Framework: TestFX and Junit
+* IDE: IntelliJ
