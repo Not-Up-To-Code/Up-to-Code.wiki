@@ -66,7 +66,7 @@ Proper communication (discussed in the section below) will ensure that each memb
 
 ## Technologies
 * Backend: Java
-* Front-end: HTML, Javalin, and Vue.js
+* Front-end: Java, HTML, Javalin, and Vue.js
 * Microservice Framework: Docker
 * User Interface Framework: JavaFX and Vue.js
 * Test Framework: TestFX and Junit
