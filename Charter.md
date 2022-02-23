@@ -35,14 +35,14 @@ Develop a tool that allows a user to:
 ### Sina Khajeh Pour
 
 * Sprint 1: No role
-* Sprint 2: No role
+* Sprint 2: Scrum Master
 * Sprint 3: No role
 * Sprint 4: No role
 
 ### Thomas Evans
 
 * Sprint 1: No role
-* Sprint 2: No role
+* Sprint 2: Product Owner 
 * Sprint 3: No role
 * Sprint 4: No role
 
