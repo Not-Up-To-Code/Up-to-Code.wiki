@@ -18,13 +18,6 @@ Develop a tool that allows a user to:
 
 ## Team Members and Scrum Roles
 
-### Alex Losser
-
-* Sprint 1: No role
-* Sprint 2: No role
-* Sprint 3: No role
-* Sprint 4: No role
-
 ### Benjamin Keninger
 
 * Sprint 1: Product Owner
