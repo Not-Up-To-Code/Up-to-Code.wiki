@@ -1,11 +1,11 @@
-Braxton 
+#### Braxton 
 * Created barebone files we will use in next Sprint
-Thomas
+#### Thomas
 * Created base client implementation
 * Created UI for client
 * Created index.html file
-Sina
+#### Sina
 * Created base server implementation
-Ben
+#### Ben
 * Created the project board
 * Did the documentation
