@@ -22,14 +22,14 @@ Develop a tool that allows a user to:
 
 * Sprint 1: Product Owner
 * Sprint 2: No role
-* Sprint 3: No role
+* Sprint 3: Scrumlord
 * Sprint 4: No role
 
 ### Braxton Soto
 
 * Sprint 1: Scrum Master
 * Sprint 2: No role
-* Sprint 3: No role
+* Sprint 3: Product Owner
 * Sprint 4: No role
 
 ### Sina Khajeh Pour
