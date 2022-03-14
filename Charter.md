@@ -22,7 +22,7 @@ Develop a tool that allows a user to:
 
 * Sprint 1: Product Owner
 * Sprint 2: No role
-* Sprint 3: Scrumlord
+* Sprint 3: Scrum Master
 * Sprint 4: No role
 
 ### Braxton Soto
@@ -37,14 +37,14 @@ Develop a tool that allows a user to:
 * Sprint 1: No role
 * Sprint 2: Scrum Master
 * Sprint 3: No role
-* Sprint 4: No role
+* Sprint 4: Product Owner
 
 ### Thomas Evans
 
 * Sprint 1: No role
 * Sprint 2: Product Owner 
 * Sprint 3: No role
-* Sprint 4: No role
+* Sprint 4: Scrum Master
 
 Scrum Lite, implemented using the Project Board tool on GitHub, will be used to track the track the progress and health of the project.
 
