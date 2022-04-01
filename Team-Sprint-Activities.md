@@ -1,4 +1,4 @@
-### Sprint 1
+## Sprint 1
 #### Braxton 
 * Created barebone files we will use in next Sprint
 #### Thomas
@@ -11,7 +11,7 @@
 * Created the project board
 * Did the documentation
 
-### Sprint 2
+## Sprint 2
 #### Braxton 
 
 #### Thomas
@@ -21,7 +21,7 @@
 #### Ben
 
 
-### Sprint 3
+## Sprint 3
 #### Braxton 
 
 #### Thomas
@@ -31,7 +31,7 @@
 #### Ben
 
 
-### Sprint 4
+## Sprint 4
 #### Braxton 
 
 #### Thomas
