@@ -1,5 +1,5 @@
 ## Sprint 1
-#### Braxton 
+#### Braxton (*Scrum Master*)
 * Created barebone files we will use in next Sprint
 #### Thomas
 * Created base client implementation
@@ -7,35 +7,35 @@
 * Created index.html file
 #### Sina
 * Created base server implementation
-#### Ben
+#### Ben (*Product Owner*)
 * Created the project board
 * Did the documentation
 
 ## Sprint 2
 #### Braxton 
 
-#### Thomas
+#### Thomas (*Product Owner*)
 
-#### Sina
+#### Sina (*Scrum Master*)
 
 #### Ben
 
 
 ## Sprint 3
-#### Braxton 
+#### Braxton (*Product Owner*)
 
 #### Thomas
 
 #### Sina
 
-#### Ben
+#### Ben (*Scrum Master*)
 
 
 ## Sprint 4
 #### Braxton 
 
-#### Thomas
+#### Thomas (*Scrum Master*)
 
-#### Sina
+#### Sina (*Product Owner*)
 
 #### Ben
