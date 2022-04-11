@@ -13,29 +13,41 @@
 
 ## Sprint 2
 #### Braxton 
+* Attempted to implement Vue.js
 
 #### Thomas (*Product Owner*)
+* Added UI layout and began card creation
 
 #### Sina (*Scrum Master*)
+* Added card jsons
 
 #### Ben
+* Attempted to implement card catalog
+* Attempted to implement json image reading
 
 
 ## Sprint 3
 #### Braxton (*Product Owner*)
+* Instantiated database and set up AWS
 
 #### Thomas
+* Added more UI design
 
 #### Sina
+* Created JSONs for cards
 
 #### Ben (*Scrum Master*)
+* Created essence practice maker
 
 
 ## Sprint 4
 #### Braxton 
+* Continued work on database
 
 #### Thomas (*Scrum Master*)
 
 #### Sina (*Product Owner*)
+* Set up vue.js
 
 #### Ben
+* Finished essence practice maker
