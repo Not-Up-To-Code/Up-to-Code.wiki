@@ -19,7 +19,7 @@
 * Added UI layout and began card creation
 
 #### Sina (*Scrum Master*)
-* Added card jsons
+* Added card templates
 
 #### Ben
 * Attempted to implement card catalog
@@ -35,6 +35,7 @@
 
 #### Sina
 * Created JSONs for cards
+*Created card exporter
 
 #### Ben (*Scrum Master*)
 * Created essence practice maker
