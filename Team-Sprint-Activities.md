@@ -24,21 +24,24 @@
 #### Ben
 * Attempted to implement card catalog
 * Attempted to implement json image reading
+* Did the documentation
 
 
 ## Sprint 3
 #### Braxton (*Product Owner*)
-* Instantiated database and set up AWS
+* Instantiated database
+*  Set up AWS accounts
 
 #### Thomas
 * Added more UI design
 
 #### Sina
 * Created JSONs for cards
-*Created card exporter
+* Created card exporter
 
 #### Ben (*Scrum Master*)
 * Created essence practice maker
+* Did the documentation 
 
 
 ## Sprint 4
@@ -52,3 +55,4 @@
 
 #### Ben
 * Finished essence practice maker
+* Did the documentation
