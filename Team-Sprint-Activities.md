@@ -47,6 +47,7 @@
 ## Sprint 4
 #### Braxton 
 * Continued work on database
+* Set up Docker
 * Final documentation
 
 #### Thomas (*Scrum Master*)
