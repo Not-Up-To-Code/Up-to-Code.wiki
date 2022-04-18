@@ -47,12 +47,15 @@
 ## Sprint 4
 #### Braxton 
 * Continued work on database
+* Final documentation
 
 #### Thomas (*Scrum Master*)
+* Final documentation
 
 #### Sina (*Product Owner*)
 * Set up vue.js
+* Final documentation
 
 #### Ben
 * Finished essence practice maker
-* Did the documentation
+* Final documentation
